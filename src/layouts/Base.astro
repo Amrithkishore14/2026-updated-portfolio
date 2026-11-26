@@ -28,6 +28,7 @@ const person = {
   '@context': 'https://schema.org', '@type': 'Person', name: site.fullName, jobTitle: 'Cloud and infrastructure engineer',
   address: { '@type': 'PostalAddress', addressLocality: 'Nottingham', addressCountry: 'GB' },
   email: `mailto:${site.email}`, url: Astro.site?.toString(), sameAs: [site.linkedin, site.github],
+alternateName: ['Amrith', 'Amrith Kishore', 'Amrith Kishore M'], givenName: 'Amrith', image: new URL(site.photo, Astro.site).toString(),
   alumniOf: ['Nottingham Trent University', 'R.M.D. Engineering College'],
   knowsAbout: ['AWS', 'Microsoft Azure', 'Cloud operations', 'Site reliability', 'Terraform', 'Web design', 'Accessibility'],
 };
